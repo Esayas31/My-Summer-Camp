@@ -1,0 +1,99 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+body{
+    background-color: #f0f0f0;
+    
+}
+section{
+    height: 100vh;
+    width: 100%;
+}
+html{
+    scroll-behavior: smooth;
+}
+.nav{
+    background-color: #333;
+    padding: 25px;
+   
+}
+.nav ul li{
+    list-style: none;
+    display: inline-block;
+    margin-right: 20px;
+    gap: 5rem;
+    font-size: medium;
+    text-align: center;
+}
+#Home{
+    background-color: rgb(67, 31, 102);
+    color: #f0f0f0;
+    text-align: center;
+}
+#Home h1{
+background-color: rgb(32, 57, 71);
+font-size: x-large;
+}
+#About{
+    background-color: rgb(127, 106, 79);
+    color: #f0f0f0;
+    text-align: center;
+}
+#Skills{
+    background-color: rgb(67, 31, 102);
+    color: #f0f0f0;
+    text-align: center;
+}
+#Projects{
+    background-color: rgb(127, 106, 79);
+    color: #f0f0f0;
+    text-align: center;
+}
+#Contacts{
+    background-color: rgb(32, 57, 71);
+    color: #f0f0f0;
+    text-align: center;
+}
+.subscribe-button{
+    background-color: rgb(57, 7, 43);
+    color: red;
+    height: 36px;
+    width: 105px;
+    border-radius: 2px;
+    cursor: pointer;
+    margin-right: 8px;
+
+}
+.subscribe-button :hover{
+    background-color:yellow;
+}
+subscribe-button:active{
+    background-color: chartreuse;
+    color: chocolate;
+    
+}
+.join-button{
+    background-color: rgb(57, 7, 43);
+    color: red;
+    height: 36px;
+    width: 105px;
+    border-radius: 2px;
+    cursor: pointer;
+    margin-right: 8px;
+}
+.join-button: hover{
+     background-color:yellow;
+
+}
+.join-button: active{
+    background-color: #fff;
+}
+#dropdown{
+    display: block;
+    position: absolute;
+}
+#dropdown ul li{
+    display: block;
+}
