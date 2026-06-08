@@ -1,9 +1,28 @@
-//const Em = document.getElementById('Em');
+let display = document.getElementById("display");
 
-//console.log(Em.textContent);
-//Em.textContent = "Welcome to Esayas Mengesha Nicola";
-const learn more about Esayas Mengesha = document.getElementsByTagName('P');
-console.log(learn more about Esayas Mengesha.length)
+function appendValue(value){
+    display.value += value;
+}
+
+function clearDisplay(){
+    display.value = "";
+}
+
+function deleteLast(){
+    display.value = display.value.slice(0, -1);
+}
+
+function calculate(){
+
+    try{
+        display.value = eval(display.value);
+    }
+
+    catch(error){
+        display.value = "Error";
+    }
+
+}
 
 
 
